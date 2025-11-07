@@ -2,13 +2,17 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
-这个 MCP 服务器提供了与豆瓣内容交互的功能，包括图书、电影、电视剧和小组讨论等。
+这个 MCP 服务器提供了与豆瓣内容交互的功能,包括图书、电影、电视剧和小组讨论等。
+
+<a href="https://glama.ai/mcp/servers/@moria97/douban-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@moria97/douban-mcp/badge" alt="Douban Server MCP server" />
+</a>
 
 ## 功能特性
 
-- 书籍：搜索、查看图书评论
-- 电影、电视剧：搜索、查看评论
-- 小组讨论：列出话题、查看话题详情
+- 书籍:搜索、查看图书评论
+- 电影、电视剧:搜索、查看评论
+- 小组讨论:列出话题、查看话题详情
 
 ## 组件
 
@@ -66,7 +70,7 @@
 
 ### 与桌面应用集成
 
-要将此服务器与桌面应用集成，请将以下内容添加到应用的服务器配置中，部分API需要用到COOKIE，请自行获取。:
+要将此服务器与桌面应用集成,请将以下内容添加到应用的服务器配置中,部分API需要用到COOKIE,请自行获取。:
 
 ```json
 {
